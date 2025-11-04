@@ -1,0 +1,3 @@
+The UserINputValidator class checks a list of string for valid oistive integers.
+It include a method called validator_positiv_integers() to filter valid and invalid numbers.
+It also has a display_message()method that prints a short description of the class.
